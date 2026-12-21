@@ -1,5 +1,5 @@
 
-# Project name
+# Project configuration
 name: 'bigquery_dbt_analytics'
 version: '1.0.0'
 config-version: 2

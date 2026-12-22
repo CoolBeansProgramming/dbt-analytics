@@ -1,12 +1,12 @@
 # E-commerce Analytics
 
-
 ## Project Overview
 
 ## Business Objectives
 
 ## Tech Stack
-|| Tool | Purpose |
+
+| Tool | Purpose |
 |---|---|
 | Google BigQuery | Cloud data warehouse |
 | dbt Core | Data transformation and modeling |
@@ -14,10 +14,12 @@
 | GitHub | Version control and project documentation |
 | Power BI | Data visualization and reporting |
 
-## Data Source 
+## Data Source
 
 ## Data Architecture
-The project follows a Medallion architecture, organizing layers into Bronze, Silver, and Gold.
+
+This project follows a Medallion architecture, organizing data
+into Bronze, Silver, and Gold layers.
 
 ```mermaid
 flowchart TD

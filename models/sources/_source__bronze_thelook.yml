@@ -1,15 +1,22 @@
 version: 2
 
 sources:
-  - name: thelook
+  - name: bronze_thelook
     database: bigquery-public-data
     schema: thelook_ecommerce
 
     tables:
         - name: orders
+            description: Order-level headers and statuses.
         - name: users
+            description: Customer profiles and demographics.
         - name: products
+            description: Product catalog metadata.
         - name: order_items
+            description: Line-item details for each order.
         - name: events
+            description: Web session and clickstream logs.
         - name: inventory_items
+            description: Individual stock units tracked in inventory.
         - name: distribution_centers
+            description: Warehouse locations.

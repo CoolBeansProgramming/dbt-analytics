@@ -1,4 +1,3 @@
-
 # Project configuration
 name: 'bigquery_dbt_analytics'
 version: '1.0.0'
@@ -25,17 +24,15 @@ clean-targets:
 models:
   bigquery_dbt_analytics:
 
-    bronze:
-      +schema: bronze
-      +materialized: table
 
-    silver:
+    staging:
       +schema: silver
-      +materialized: table
+      +materialized: view
 
-    gold:
+    intermediate:
+      +schema: silver
+      +materialized: view
+
+    marts:
       +schema: gold
-      +materialized: table
-
-    example:
       +materialized: table

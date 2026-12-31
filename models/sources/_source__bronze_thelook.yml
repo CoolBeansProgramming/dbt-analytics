@@ -8,14 +8,29 @@ sources:
     tables:
       - name: orders
         description: Order-level headers and statuses.
+        config:
+          loaded_at_field: created_at
+          freshness:
+            warn_after: {count: 2, period: day}
+            error_after: {count: 3, period: day}
       - name: users
         description: Customer profiles and demographics.
       - name: products
         description: Product catalog metadata.
       - name: order_items
         description: Line-item details for each order.
+        config:
+          loaded_at_field: created_at
+          freshness:
+            warn_after: {count: 2, period: day}
+            error_after: {count: 3, period: day}
       - name: events
         description: Web session and clickstream logs.
+        config:
+          loaded_at_field: created_at
+          freshness:
+            warn_after: {count: 2, period: day}
+            error_after: {count: 3, period: day}
       - name: inventory_items
         description: Individual stock units tracked in inventory.
       - name: distribution_centers
